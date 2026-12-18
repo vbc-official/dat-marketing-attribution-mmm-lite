@@ -1,0 +1,17 @@
+{
+  "name": "dat-marketing-attribution-mmm-lite",
+  "displayName": "Practical Multi-Touch Attribution and Lightweight Media Mix Modeling (Phân bổ đa điểm chạm (MTA) và mô hình hóa hỗn hợp tiếp thị (MMM) gọn nhẹ)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dat-marketing-attribution-mmm-lite",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Practical Multi-Touch Attribution and Lightweight Media Mix Modeling | Phân bổ đa điểm chạm (MTA) và mô hình hóa hỗn hợp tiếp thị (MMM) gọn nhẹ - Đo lường ROI các kênh marketing bằng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply dat-marketing-attribution-mmm-lite (Phân bổ đa điểm chạm (MTA) và mô hình hóa hỗn hợp tiếp thị (MMM) gọn nhẹ) to my current task",
+    "Validate inputs and checklist for dat-marketing-attribution-mmm-lite"
+  ]
+}
